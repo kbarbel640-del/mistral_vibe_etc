@@ -10,6 +10,6 @@
     "test": "node --check index.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.17.0"
+    "@modelcontextprotocol/sdk": "^1.32.0"
   }
 }
